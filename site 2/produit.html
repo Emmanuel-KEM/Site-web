@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - Maillots Style</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== Reset & Fonts ===== */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        body { background-color: #f8f8f8; color: #333; }
+
+        /* ===== Navbar ===== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background: linear-gradient(90deg, #4e54c8, #8f94fb);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .navbar .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .navbar .logo:hover { transform: scale(1.1); }
+        .navbar nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+        .navbar nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .navbar nav ul li a:hover {
+            background-color: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1596496055316-40858b7d5d43?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            padding: 0 20px;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+        .hero h1 { font-size: 3.5rem; z-index: 1; }
+
+        /* ===== Products Section ===== */
+        .products {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .products h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .product-card img { width: 100%; display: block; }
+        .product-card h3 { padding: 15px; font-size: 1.3rem; }
+        .product-card p { padding: 0 15px 15px; color: #666; }
+        .product-card .price { padding: 0 15px 15px; font-weight: bold; color: #ff4c3b; font-size: 1.2rem; }
+        .product-card button {
+            margin: 0 15px 15px;
+            padding: 10px;
+            width: calc(100% - 30px);
+            border: none;
+            border-radius: 50px;
+            background-color: #4e54c8;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .product-card button:hover { background-color: #8f94fb; }
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        footer a { color: #ff4c3b; text-decoration: none; }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 768px) {
+            .navbar { flex-direction: column; padding: 15px 20px; }
+            .navbar nav ul { flex-direction: column; gap: 10px; margin-top: 10px; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">ZYKEM</div>
+        <nav>
+            <ul>
+                <li><a href="acc.html">Accueil</a></li>
+                <li><a href="produit.html">Produits</a></li>
+                <li><a href="Apropos.html">À propos</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="compte.html">Compte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Nos Maillots</h1>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <h2>Découvrez nos produits</h2>
+        <div class="product-grid">
+            <!-- 1 à 4 -->
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.24_053e7760.jpg">
+                <h3>Maillot Classique</h3>
+                <p>Confortable et stylé pour tous les jours.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Maillot Classique au panier">Ajouter au panier</button>
+            </div>
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.22_834d2178.jpg">
+                <h3>Maillot Sportif</h3>
+                <p>Idéal pour la performance sur le terrain.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Maillot Sportif au panier">Ajouter au panier</button>
+            </div>
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.21_da510442.jpg">
+                <h3>Édition Limitée</h3>
+                <p>Design unique pour se démarquer.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Édition Limitée au panier">Ajouter au panier</button>
+            </div>
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.20_b54619b7.jpg">
+                <h3>Maillot Fan</h3>
+                <p>Montrez votre soutien avec style.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Maillot Fan au panier">Ajouter au panier</button>
+            </div>
+            <!-- 5 à 8 -->
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.20_2eda484c.jpg">
+                <h3>Maillot Classique 2</h3>
+                <p>Version alternative pour tous les jours.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Maillot Classique 2 au panier">Ajouter au panier</button>
+            </div>
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.19_c3d4aaea.jpg">
+                <h3>Maillot Sportif 2</h3>
+                <p>Idéal pour la performance sur le terrain.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Maillot Sportif 2 au panier">Ajouter au panier</button>
+            </div>
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.19_9697dc4d.jpg">
+                <h3>Édition Limitée 2</h3>
+                <p>Design unique pour se démarquer.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Édition Limitée 2 au panier">Ajouter au panier</button>
+            </div>
+            <div class="product-card">
+                <img src="./WhatsApp Image 2025-12-09 à 20.09.18_29f271fd.jpg">
+                <h3>Maillot Fan 2</h3>
+                <p>Montrez votre soutien avec style.</p>
+                <div class="price">5 000 FCFA</div>
+                <button aria-label="Ajouter Maillot Fan 2 au panier">Ajouter au panier</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        &copy; 2026 Maillots Style. Tous droits réservés. | <a href="#">Contact</a>
+    </footer>
+
+</body>
+</html>

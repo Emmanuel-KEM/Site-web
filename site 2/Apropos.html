@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Maillots Style</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== Reset & Fonts ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        /* ===== Navbar ===== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background: linear-gradient(90deg, #4e54c8, #8f94fb);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .navbar .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .navbar .logo:hover {
+            transform: scale(1.1);
+        }
+        .navbar nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+        .navbar nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .navbar nav ul li a:hover {
+            background-color: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1603034929995-3d7d9c0d7bfa?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            padding: 0 20px;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            z-index: 1;
+        }
+
+        /* ===== About Section ===== */
+        .about {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+        .about p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        /* ===== Team Section ===== */
+        .team {
+            margin-top: 60px;
+        }
+        .team h3 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .team-member {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+        .team-member h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        .team-member p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #ff4c3b;
+            text-decoration: none;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                padding: 15px 20px;
+            }
+            .navbar nav ul {
+                flex-direction: column;
+                gap: 10px;
+                margin-top: 10px;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">ZYKEM</div>
+        <nav>
+            <ul>
+                <li><a href="acc.html">Accueil</a></li>
+                <li><a href="produit.html">Produits</a></li>
+                <li><a href="Apropos.html">À propos</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="compte.html">Compte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>À propos de nous</h1>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>Notre Histoire</h2>
+        <p>Maillots Style est née de la passion pour le sport et le style. Nous avons commencé avec l'idée simple de créer des maillots uniques et tendance, adaptés à tous ceux qui veulent allier performance et élégance.</p>
+        <p>Notre mission est de fournir des produits de qualité, accessibles et stylés, pour que chaque fan ou sportif puisse afficher son identité avec fierté.</p>
+
+        <div class="team">
+            <h3>Notre Équipe</h3>
+            <div class="team-grid">
+                <div class="team-member">
+                   
+                    <h4>Koh Emmanuel</h4>
+                    <p>Fondateur & Directeur</p>
+                </div>
+                <div class="team-member">
+                  
+                    <h4>Zouzou Samuel</h4>
+                    <p>Designer Principal</p>
+                </div>
+                <div class="team-member">
+                    <h4>Ali franck</h4>
+                    <p>Responsable Marketing</p>
+                </div>
+                <div class="team-member">
+                  
+                    <h4>Sophie Aya</h4>
+                    <p>Support Client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Maillots Style. Tous droits réservés. | <a href="#">Contact</a>
+    </footer>
+
+</body>
+</html>
